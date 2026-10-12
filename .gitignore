@@ -1,2 +1,3 @@
-# Compiled executables
+# Compiled executables and objects
 *.exe
+*.o
