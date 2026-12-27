@@ -15,9 +15,6 @@
 
 A clean 2D House program implemented directly using the template and primitives of **Sample 02** from the lecture slides (*CSC 307 Graphics Programming*).
 
-`practice.cpp` is a separate exercise: translation, rotation, scaling and reflection of a triangle. Run it with `run_practice.bat`.
-
-
 ## Sample 02 Structure & Primitives Used:
 - **`init()`**: Sets projection matrix with `glOrtho(-1.0, 1.0, -1.0, 1.0, -1.0, 1.0)` and background with `glClearColor()`.
 - **`display()`**:
